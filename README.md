@@ -1,4 +1,3 @@
-test
 # Clover Vet — Data Science Specialist
 
 Repository ini digunakan untuk mengumpulkan hasil pekerjaan Data Science pada proyek capstone Clover Vet.
