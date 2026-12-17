@@ -99,7 +99,7 @@ Rekomendasi berikut disusun pada tahap analisis sebagai masukan bagi tim lain.
 pip install pandas numpy matplotlib seaborn openpyxl
 ```
 
-Letakkan `clover_vet_booking_raw.csv` dan `dataset_intent_clover_vet.csv` pada direktori yang sama dengan `Clover_Vet_Data_Analysis.ipynb`, atau sesuaikan jalur berkas pada sel pemuatan data. Buka notebook di Jupyter Notebook, VS Code, atau Google Colab, lalu jalankan seluruh sel secara berurutan (*Run All*).
+Letakkan `clover_vet_booking_raw.csv` dan `dataset_intent_clover_vet_new.csv` pada direktori yang sama dengan `Clover_Vet_Data_Analysis.ipynb`, atau sesuaikan jalur berkas pada sel pemuatan data. Buka notebook di Jupyter Notebook, VS Code, atau Google Colab, lalu jalankan seluruh sel secara berurutan (*Run All*).
 
 **Dashboard.** Pasang dependensi dan jalankan aplikasi dari direktori utama repositori:
 
