@@ -43,7 +43,7 @@ clover-vet-data-science/
 | `Notebook/Clover_Vet_Data_Analysis.ipynb` | Notebook analisis lengkap: Data Wrangling (Gathering, Assessing, Cleaning), EDA, visualisasi untuk tiga pertanyaan bisnis, serta Conclusion & Recommendation. |
 | `data/clover_vet_booking_raw.csv` | Dataset simulasi booking mentah (600 baris, 15 kolom) yang memuat kasus uji masalah kualitas data. |
 | `data/clover_vet_booking_clean.csv` / `.xlsx` | Dataset booking hasil pembersihan dan validasi (578 baris, 18 kolom). Berkas CSV ini juga menjadi sumber data Dashboard Business Analytics. |
-| `data/dataset_intent_clover_vet.csv` | Dataset percakapan untuk klasifikasi intent (800 baris, 8 kategori intent): 724 baris sintetis dan 76 percakapan pelanggan nyata. |
+| `data/dataset_intent_clover_vet_new.csv` | Dataset percakapan untuk klasifikasi intent (800 baris, 8 kategori intent): 724 baris sintetis dan 76 percakapan pelanggan nyata. |
 | `data/clover_vet_data_dictionary.xlsx` | Kamus data dataset booking (Raw dan Clean), daftar kategori dan status valid, serta log 62 catatan masalah data. |
 | `data/data_dictionary_services.xlsx` | Kamus data pemetaan katalog layanan (85 item layanan). |
 | `data/Laporan_Analisis_Data_Science_Clover_Vet.docx` | Laporan analisis, peran data, asumsi sementara, dan rekomendasi untuk tim sistem. |
