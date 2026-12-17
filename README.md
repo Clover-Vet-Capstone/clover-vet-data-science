@@ -87,7 +87,7 @@ Rekomendasi berikut disusun pada tahap analisis sebagai masukan bagi tim lain.
 
 **Backend (Alda, FS-1).** Terapkan validasi ketat untuk *field* wajib (nama pemilik, nomor HP berawalan 62, tanggal ISO, dan jam kelipatan 30 menit), pencegahan duplikasi, serta pengecekan ketersediaan slot secara dinamis agar kapasitas mudah disesuaikan dengan jumlah dokter yang bertugas, baik dua dokter saat ini maupun tiga dokter di masa depan.
 
-**Data dan model intent (Bening, DS, dan Hanna, AE-1).** Gunakan *stratified split* agar proporsi 8 kelas terjaga, pastikan tidak ada irisan teks antara data latih dan data uji, pantau metrik per kelas karena `darurat` dan `tanya_jam_lokasi` memiliki data paling sedikit, serta siapkan skenario uji terpisah, misalnya dengan percakapan pelanggan nyata, untuk mengukur ketahanan model terhadap variasi bahasa baru.
+**Data dan model intent (Hanna, AE-1).** Gunakan *stratified split* agar proporsi 8 kelas terjaga, pastikan tidak ada irisan teks antara data latih dan data uji, pantau metrik per kelas karena `darurat` dan `tanya_jam_lokasi` memiliki data paling sedikit, serta siapkan skenario uji terpisah, misalnya dengan percakapan pelanggan nyata, untuk mengukur ketahanan model terhadap variasi bahasa baru.
 
 **Chatbot dan Dashboard Admin (Saphira, AE-2, serta Ironia dan Putri, FS-2 dan FS-3).** Arahkan alur booking chatbot agar meminta data wajib, menanyakan `notes` secara opsional, dan mengarahkan pilihan jam sesuai interval 30 menit tanpa memblokir hari tertentu secara kaku. Pada Dashboard Admin, tampilkan keterangan yang rapi saat `notes` kosong serta penanda visual untuk memantau kepadatan slot dan pembagian jadwal dokter.
 
